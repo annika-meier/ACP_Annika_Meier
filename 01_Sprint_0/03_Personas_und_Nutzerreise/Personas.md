@@ -6,7 +6,7 @@
 
 Die Personas konkretisieren die vier Zielgruppen des Product Vision Boards und dienen als Grundlage für die Customer Journey Map, die Ableitung von User Stories und die Priorisierung von Anforderungen.
 
-Sie basieren auf den initialen Nutzerinterviews. Pro Zielgruppe liegt bislang ein Interviewgespräch vor. Die Personas sind daher explorative Nutzerarchetypen und werden im weiteren Projektverlauf anhand von Nutzerfeedback überprüft und gegebenenfalls angepasst.
+Sie basieren auf den initialen Nutzerinterviews. Pro Zielgruppe liegt bislang ein Interviewgespräch vor. Die Personas sind daher explorative Nutzerarchetypen und werden im weiteren Projektverlauf anhand von Nutzerfeedback überprüft.
 
 Namen, biografische Ergänzungen und Charakterbeschreibungen dienen der fiktiven Konkretisierung. Die Porträts wurden mit KI generiert; die Zitate sind sinngemäße Verdichtungen und keine wörtlichen Interviewzitate.
 
@@ -26,7 +26,6 @@ Die Vorlage orientiert sich an den in der Vorlesung vorgestellten Persona-Bestan
 | Sinngemäßes Zitat | Vermittelt die Perspektive der Persona in alltagsnaher Sprache. |
 | Interviewreferenz | Macht die Herkunft der Erkenntnisse nachvollziehbar und grenzt sie von fiktiven Ergänzungen ab. |
 
-Das einheitliche Layout mit neutralen Grautönen und dezenten grünen Akzenten erleichtert den Vergleich der vier Personas und passt zur bisherigen Projektdokumentation. Die visuelle Trennung von persönlichem Profil und produktbezogenen Erkenntnissen unterstützt die schnelle Orientierung. Die zurückhaltende Gestaltung ermöglicht zudem die Wiederverwendung der Vorlage in anderen Projekten und Präsentationslayouts.
 
 ## 3. Auswahl der primären Persona
 
@@ -37,8 +36,6 @@ Alex (P01 – Individuelle Heimwerker) ist die initiale primäre Persona. Bei di
 ### P01 – Individuelle Heimwerker
 
 **Alex** · Primäre Persona
-
-<img src="Bilder/Alex.jpg" alt="Fiktives KI-generiertes Porträt von Alex" width="280">
 
 *Fiktives, KI-generiertes Porträt*
 
@@ -82,7 +79,6 @@ Individuelle Komplettlösungen mit möglichst wenig Such- und Planungsaufwand.
 
 **Tobias Schneider** · Weitere Persona
 
-<img src="Bilder/Tobias.jpg" alt="Fiktives KI-generiertes Porträt von Tobias Schneider" width="280">
 
 *Fiktives, KI-generiertes Porträt*
 
@@ -126,7 +122,6 @@ Schnelle, unkomplizierte Orientierung und Beschaffung ohne unnötige Umwege.
 
 **Lea** · Weitere Persona
 
-<img src="Bilder/Lea.jpg" alt="Fiktives KI-generiertes Porträt von Lea" width="280">
 
 *Fiktives, KI-generiertes Porträt*
 
@@ -170,7 +165,6 @@ Vertrauen in den Betrieb und Sicherheit bei der Auswahl geeigneter Materialien.
 
 **Martin Vogt** · Weitere Persona
 
-<img src="Bilder/Martin.jpg" alt="Fiktives KI-generiertes Porträt von Martin Vogt" width="280">
 
 *Fiktives, KI-generiertes Porträt*
 
