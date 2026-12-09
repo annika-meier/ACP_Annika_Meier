@@ -207,6 +207,5 @@ Planbarkeit und unkomplizierte Zusammenarbeit mit einem vertrauenswürdigen regi
 
 - [Interviewauswertung](../01_Nutzeranalyse/Interviewauswertung.md)
 - [Product Vision Board](../02_Produktvision/Product_Vision_Board.md)
-- [Visuelle Persona-Vorlage (PowerPoint)](ACP_Personas_V2.pptx)
 
 **Methodische Grundlage:** Cooper, A. (1999): *The Inmates Are Running the Asylum*. Macmillan. Vorlesung Agile Vorgehensmodelle, HTWG Konstanz.
