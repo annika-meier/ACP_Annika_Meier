@@ -34,15 +34,7 @@ Die initiale Einordnung leite ich aus den Nutzerinterviews, dem Product Vision B
 | EP-07 | Funktionierende Navigation und mobile Nutzbarkeit | B | Die grundlegende Bedienbarkeit wird vorausgesetzt. |
 | EP-07 | Konsistentes Design und verständliche Informationsdarstellung | L | Eine übersichtliche Darstellung kann die Orientierung und Bedienung verbessern. |
 
-Indifferente Merkmale kann ich aus den bisherigen Interviews nicht eindeutig ableiten. Deshalb nehme ich keine künstlichen Zuordnungen vor.
-
-## 3. Konsequenzen für die Inkrementplanung
-
-- **Basismerkmale:** Das erste Inkrement soll einen durchgängigen grundlegenden Nutzerweg ermöglichen: den Betrieb kennenlernen, Leistungen einschließlich Rundholzverarbeitung verstehen und Kontakt aufnehmen können.
-- **Leistungsmerkmale:** Ich ergänze diejenigen Informationen und Funktionen, die den Such- und Planungsaufwand besonders wirksam reduzieren können.
-- **Begeisterungsmerkmale:** Den Projektfinder betrachte ich aufgrund der Bedürfnisse meiner primären Persona Alex als bevorzugtes Begeisterungsmerkmal. Ich strebe eine erste nutzbare Ausprägung möglichst früh an, um den Mehrwert überprüfen zu können. Die konkrete Zuordnung zu den beiden Inkrementen erfolgt bei der Inkrementplanung.
-
-Die Kano-Kategorie allein bestimmt nicht die Umsetzungsreihenfolge. Ich berücksichtige zusätzlich den erwarteten Nutzernutzen, den Aufwand, technische Abhängigkeiten und Risiken sowie das Zeitbudget von 40 Stunden. Die Abstimmung der Priorisierung mit dem Auftraggeber steht noch aus.
+Indifferente Merkmale kann ich aus den bisherigen Interviews nicht eindeutig ableiten.
 
 Die Kano-Kategorien werden bei der Erstellung der User Stories in die Story Map übernommen. Das konkrete Release-Mapping erfolgt anschließend in der Inkrementplanung.
 
