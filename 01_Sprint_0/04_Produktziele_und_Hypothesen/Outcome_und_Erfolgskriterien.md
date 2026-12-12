@@ -1,8 +1,5 @@
 # Produktziel, Outcome und Erfolgskriterien
 
-**Projekt:** ACP – Webanwendung Sägewerk  
-**Phase:** Sprint 0 – Analyse und Konzeption  
-**Stand:** Initiale Planung
 
 ## 1. Übergeordnetes Produktziel (Product Goal)
 
@@ -116,9 +113,7 @@ Für jedes relevante Erfolgskriterium dokumentiere ich die tatsächlichen Ergebn
 
 Die Evaluation dient der explorativen Überprüfung des Nutzernutzens. Aufgrund der kleinen Stichprobe sind keine repräsentativen Aussagen über sämtliche potenziellen Kunden möglich.
 
-Eine langfristig höhere digitale Reichweite, mehr Kundenanfragen oder zusätzliche Neukunden sind mögliche weiterführende Wirkungen. Diese lassen sich innerhalb des kurzen ACP-Projektzeitraums jedoch voraussichtlich nicht zuverlässig nachweisen. Deshalb definiere ich sie nicht als verbindliche Erfolgskriterien für den MVP.
-
-Den Einsatz von KI im Co-Creation-Prozess dokumentiere und reflektiere ich unabhängig von der optionalen Integration einer KI-Funktion in die Webanwendung. Ob und in welcher Form eine solche Funktion realisiert werden kann, prüfe ich im weiteren Projektverlauf.
+Eine langfristig höhere digitale Reichweite, mehr Kundenanfragen oder zusätzliche Neukunden sind mögliche weiterführende Wirkungen. Diese lassen sich innerhalb des kurzen ACP-Projektzeitraums jedoch voraussichtlich nicht zuverlässig nachweisen. Deshalb habe ich sie nicht als verbindliche Erfolgskriterien für den MVP definiert.
 
 ## 7. Weiterführende Dokumente
 
