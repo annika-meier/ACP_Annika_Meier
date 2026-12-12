@@ -2,9 +2,9 @@
 
 ## Aufbau
 
-Ich ordne die User Stories entlang der Nutzerreise unter den sieben Epics an. EP-05 bildet einen alternativen Pfad für Kunden mit Rundholz; EP-07 gilt übergreifend. Die Excel-Datei enthält die farbliche Zielgruppenkennzeichnung. Mehrfachzuordnungen sind neutral hinterlegt und ausgeschrieben bzw. abgekürzt.
+User Stories werden entlang der Nutzerreise unter den sieben Epics angeordnet. EP-05 bildet einen alternativen Pfad für Kunden mit Rundholz; EP-07 gilt übergreifend. Die Excel-Datei enthält die farbliche Zielgruppenkennzeichnung. Mehrfachzuordnungen sind neutral hinterlegt und ausgeschrieben bzw. abgekürzt.
 
-Der Auftraggeber ist eine zusätzliche Nutzerrolle in EP-06 und erhält die Anfragen über sein bestehendes E-Mail-Postfach. Die Kano-Kategorien übernehme ich aus der initialen [Kano-Priorisierung](Kano_Priorisierung.md). Die Release-Zuordnung ist ein Vorschlag und wird anhand der Machbarkeit und des Zeitbudgets überprüft. Eine Abstimmung mit dem Auftraggeber ist noch offen. Die drei ergänzten Auftraggeber-Stories und ihre Kano-Einordnung sind initiale Vorschläge. Der E-Mail-Entwurf wird vom Kunden selbst versendet; ein automatischer Versand oder ein separates Dashboard ist nicht vorausgesetzt.
+Der Auftraggeber ist eine zusätzliche Nutzerrolle in EP-06 und erhält die Anfragen über sein bestehendes E-Mail-Postfach ggf Möglichkeit für WhatsApp. Die Kano-Kategorien übernehme ich aus der initialen [Kano-Priorisierung](Kano_Priorisierung.md). Die Release-Zuordnung ist ein Vorschlag und wird anhand der Machbarkeit und des Zeitbudgets angepasst. 
 
 **Legende:** B = Basis, L = Leistung, BG = Begeisterung; IH = Individuelle Heimwerker, SH = Spontane Heimwerker, OE = Öffentliche Einrichtungen, RH = Kunden mit Rundholz; AG = Auftraggeber (Sägewerksinhaber).
 
@@ -349,4 +349,3 @@ Als Sägewerksinhaber möchte ich direkt auf eingegangene Anfragen antworten und
 - [Kano-Priorisierung](Kano_Priorisierung.md)
 - [Customer Journey Map](../03_Personas_und_Nutzerreise/Customer_Journey_Map.md)
 - [Outcome und Erfolgskriterien](../04_Produktziele_und_Hypothesen/Outcome_und_Erfolgskriterien.md)
-- AUME, Iteration 0 mit Seezeit, Folien 13–14 (Epics, Story Map, Kano und Release-Mapping).
