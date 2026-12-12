@@ -1,12 +1,12 @@
 # Product Backlog
 
-Ich führe mein Product Backlog zentral in GitHub. Die 25 initialen User Stories wurden aus den Epics, der Kano-Priorisierung und der Story Map abgeleitet und als einzelne Issues angelegt.
+Die 25 initialen User Stories wurden aus den Epics, der Kano-Priorisierung und der Story Map abgeleitet und als einzelne Issues angelegt. Den Product Backlog führe ich in GitHub unter Projekte
 
 - [GitHub Project – ACP – Webanwendung Sägewerk (Projektauswahl)](https://github.com/users/annika-meier/projects)
 - [User Stories im Repository](https://github.com/annika-meier/ACP_Annika_Meier/issues?q=is%3Aissue+label%3Aenhancement)
 - [Story Map und initiales Release-Mapping](Story_Map.md)
 
-Jedes Issue enthält die User Story, überprüfbare Akzeptanzkriterien sowie die Zuordnung zu Epic, Zielgruppe, Kano-Kategorie und geplantem Release. Die initiale Release-Zuordnung dient als Grundlage für die Sprintplanung.
+Jedes Issue enthält die User Story, überprüfbare Akzeptanzkriterien sowie die Zuordnung zu Epic, Zielgruppe, Kano-Kategorie und geplantem Release. Die Release-Zuordnung dient als Orientierung für die Sprintplanung.
 
 ## Organisation im Kanban-Board
 
