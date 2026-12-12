@@ -38,4 +38,3 @@ Indifferente Merkmale kann ich aus den bisherigen Interviews nicht eindeutig abl
 
 Die Kano-Kategorien werden bei der Erstellung der User Stories in die Story Map übernommen. Das konkrete Release-Mapping erfolgt anschließend in der Inkrementplanung.
 
-**Grundlagen:** Agile Vorgehensmodelle, Folie 43; AUME – Iteration 0 mit Seezeit, Folie 14; Kano et al. (1984), *Attractive Quality and Must-Be Quality*.
